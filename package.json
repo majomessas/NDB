@@ -1,0 +1,12 @@
+{
+  "name": "noche-de-bardo-netlify",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/room.test.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "@netlify/blobs": "11.1.15" }
+}
